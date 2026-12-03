@@ -26,7 +26,7 @@
   "color": "#E85D04",
   "icon": "icon.png",
   "categories": [
-    "adult",
+    "adult"
   ],
   "streamHosts": "any",
   "settings": [
